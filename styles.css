@@ -1199,6 +1199,8 @@ section.hero { padding-top: 110px; }
   background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
 }
 .cert-card.google-cert:hover { transform: none; border-color: rgba(66, 133, 244, 0.45); }
+.google-cert .cert-image img { height: auto; max-height: 420px; object-fit: contain; }
+.google-cert .cert-actions { flex-wrap: wrap; }
 
 .gcert-head {
   display: flex;
