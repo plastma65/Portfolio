@@ -292,10 +292,12 @@ section.hero { padding-top: 110px; }
 .about-text p { margin-bottom: 18px; font-size: 1.02rem; color: var(--text-1); }
 .about-text strong { color: var(--neon); font-weight: 600; }
 .about-highlights {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 14px; margin-top: 30px;
 }
 .highlight-item {
+  min-height: 80px;
   display: flex; align-items: center; gap: 14px;
   padding: 14px 18px;
   background: var(--bg-1);
@@ -306,6 +308,12 @@ section.hero { padding-top: 110px; }
 .highlight-item:hover { border-color: var(--neon); transform: translateY(-2px); box-shadow: var(--glow-neon); }
 .highlight-item i { color: var(--neon); font-size: 1.2rem; width: 28px; text-align: center; }
 .highlight-item span { font-weight: 500; color: var(--text-0); font-size: 0.93rem; }
+@media (max-width: 700px) {
+  .about-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .about-highlights { grid-template-columns: 1fr; }
+}
 
 /* SKILLS */
 .skills-grid {
@@ -1053,6 +1061,9 @@ section.hero { padding-top: 110px; }
   color: #c88bff;
   border: 1px solid rgba(177, 78, 255, 0.4);
 }
+.event-card + .event-card { margin-top: 16px; }
+.event-info { min-width: 0; }
+.event-info .course-link { margin-top: 12px; }
 .project-tag.in-progress {
   background: rgba(255, 183, 0, 0.12);
   color: var(--amber);
