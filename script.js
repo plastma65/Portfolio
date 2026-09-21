@@ -222,40 +222,11 @@
 
   /* ---------- Portfolio content refresh ---------- */
   function initPortfolioContent() {
-    document.title = "Trần Tuấn Anh — Cyber Security & AI/ML Portfolio";
-
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) {
-      meta.setAttribute(
-        "content",
-        "Trần Tuấn Anh - Cyber Security Intern portfolio with web security, HTB/CTF, AI threat detection, Luna Zero 110M and applied AI/ML projects."
-      );
-    }
-
     const linkedinUrl =
       "https://www.linkedin.com/in/tu%E1%BA%A5n-anh-tr%E1%BA%A7n-930008309/";
     document.querySelectorAll('a[href*="linkedin.com/in/"]').forEach(function (link) {
       link.href = linkedinUrl;
     });
-
-    const heroDescription = document.querySelector(".hero-description");
-    if (heroDescription) {
-      heroDescription.innerHTML =
-        "Sinh viên Công nghệ Thông tin tại Đại học Công nghệ Sài Gòn (STU), tập trung chính vào " +
-        "<strong>Cyber Security</strong>: web security, pentesting, CTF và threat detection. " +
-        "Song song, tôi xây dựng các hệ thống <strong>AI / Machine Learning</strong> và LLM từ training đến deployment. " +
-        "Đang tìm kiếm cơ hội thực tập <strong>Cyber Security</strong> hoặc <strong>AI / ML</strong>, với định hướng dài hạn ở giao điểm giữa AI và Security.";
-    }
-
-    const aboutParagraphs = document.querySelectorAll(".about-text > p");
-    if (aboutParagraphs.length >= 4) {
-      aboutParagraphs[3].innerHTML =
-        "<strong>Cyber Security là hướng tôi ưu tiên</strong>, đặc biệt là web security, pentesting, threat detection và red teaming. " +
-        "Song song, tôi phát triển nền tảng AI/ML để hiểu sâu hơn các hệ thống hiện đại: xây <strong>Luna Zero</strong> — " +
-        "mô hình ngôn ngữ tiếng Việt khoảng <strong>110M tham số train hoàn toàn từ số 0</strong>, fine-tune " +
-        "<strong>Qwen3-4B bằng QLoRA</strong> cho Luna, và xây RAG/anomaly-detection pipeline. " +
-        "Mục tiêu dài hạn là khai thác tốt cả hai năng lực tại giao điểm giữa <strong>AI và Security</strong>.";
-    }
 
     const nlpCategory = Array.from(document.querySelectorAll(".skill-category")).find(function (card) {
       const heading = card.querySelector("h3");
