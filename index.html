@@ -252,6 +252,67 @@
         <div class="projects-grid">
           <article class="project-card reveal">
             <div class="project-header">
+              <div class="project-icon"><i class="fas fa-user-secret"></i></div>
+              <div class="project-meta">
+                <span class="project-tag security">AI Red Team</span>
+                <span class="project-year">2026 · Open source</span>
+              </div>
+            </div>
+            <h3 class="project-title">
+              RedGate — Red team tìm và chặn rò rỉ riêng tư trong dữ liệu xe
+            </h3>
+            <div class="project-stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">pandas</span>
+              <span class="tech-chip">Pandera</span>
+              <span class="tech-chip">Ollama / Qwen3</span>
+              <span class="tech-chip">HMAC</span>
+              <span class="tech-chip">pytest</span>
+            </div>
+            <p class="project-role">
+              <i class="fas fa-user-secret"></i> <strong>Role:</strong> Dự án cá nhân, mã nguồn mở (MIT)
+            </p>
+            <ul class="project-points">
+              <li>
+                Tấn công <strong>metadata</strong> của dữ liệu xe như một attacker: dò số khung, số điện thoại thô,
+                đảo ngược <strong>token hash không salt</strong> và suy ra nhà tài xế từ GPS.
+              </li>
+              <li>
+                Trên đội xe <strong>giả lập</strong> 20 chiếc, tìm ra nhà của <strong>20/20 tài xế</strong>
+                mà không cần xem video.
+              </li>
+              <li>
+                Chuyển phát hiện thành <strong>luật kiểm tra dữ liệu</strong> được tự động kiểm chứng. LLM chạy local
+                chỉ được chọn luật từ danh sách cố định, không được viết code.
+              </li>
+              <li>
+                Tạo bản dữ liệu an toàn hơn: che vị trí nhạy cảm bằng <strong>vùng dịch tâm bí mật</strong>, đổi token
+                theo từng chuyến, rồi tấn công lại để đo phần còn lộ.
+              </li>
+            </ul>
+            <div class="project-stats">
+              <div class="pstat">
+                <span class="pstat-value">20/20</span>
+                <span class="pstat-label">Nhà bị lộ (giả lập)</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-value">12</span>
+                <span class="pstat-label">Loại lỗ hổng</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-value">88</span>
+                <span class="pstat-label">Tests</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/plastma65/RedGate"
+                 target="_blank" rel="noopener" class="project-action">
+                <i class="fab fa-github"></i> Source code
+              </a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-header">
               <div class="project-icon"><i class="fas fa-radiation"></i></div>
               <div class="project-meta">
                 <span class="project-tag thesis">Luận văn tốt nghiệp</span>
@@ -1077,11 +1138,11 @@
                 <span class="cval">+84 909 874 538</span>
               </span>
             </a>
-            <a href="https://linkedin.com/in/tuan-anh-tran-930008309" target="_blank" rel="noopener" class="contact-link linkedin">
+            <a href="https://www.linkedin.com/in/tuananhtran-sec" target="_blank" rel="noopener" class="contact-link linkedin">
               <i class="fab fa-linkedin"></i>
               <span class="contact-link-label">
                 <span class="ctype">LinkedIn</span>
-                <span class="cval">tuan-anh-tran-930008309</span>
+                <span class="cval">in/tuananhtran-sec</span>
               </span>
             </a>
             <a href="https://github.com/plastma65" target="_blank" rel="noopener" class="contact-link github">
@@ -1114,7 +1175,7 @@
           <div class="footer-social">
             <a href="https://ctf.hackthebox.com/user/profile/388852" target="_blank" rel="noopener" aria-label="HackTheBox"><i class="fas fa-cube"></i></a>
             <a href="https://github.com/plastma65" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/tuan-anh-tran-930008309" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/tuananhtran-sec" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             <a href="mailto:tuananhtran.sec@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
           </div>
           <p class="footer-copyright">© 2026 Trần Tuấn Anh. All rights reserved.</p>

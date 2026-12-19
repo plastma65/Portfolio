@@ -223,7 +223,7 @@
   /* ---------- Portfolio content refresh ---------- */
   function initPortfolioContent() {
     const linkedinUrl =
-      "https://www.linkedin.com/in/tu%E1%BA%A5n-anh-tr%E1%BA%A7n-930008309/";
+      "https://www.linkedin.com/in/tuananhtran-sec";
     document.querySelectorAll('a[href*="linkedin.com/in/"]').forEach(function (link) {
       link.href = linkedinUrl;
     });
